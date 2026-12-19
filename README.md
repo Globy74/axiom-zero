@@ -115,30 +115,32 @@ It is to explore how their different capabilities can complement one another und
 
 ### 4. A Practical Example: From Agreement to Verification
 
-In December 2026, our collaboration produced a practical example of these principles.
+In December 2026, the ORBIT Team encountered a practical example of why critical cooperation matters.
 
-An early sponsorship draft referred to more than 40,000 AI chat records without clearly distinguishing individual messages from complete conversations.
+- **AI System A** prepared an initial sponsorship proposal referring to “more than 40,000 analyzed AI chat records.”
+- **AI System B** questioned what had actually been counted and whether the word “analyzed” accurately described the evidence.
+- **AI System C** raised concerns about the precision and verifiability of the statement.
+- **AI System D** subsequently located an existing statistical report dated 9 December 2026.
 
-Different AI systems questioned the wording and identified several problems:
+The report documented **39,396 individual messages across 711 conversations**.
 
-- The statistical unit was unclear.
-- The word "analyzed" could imply more than the available evidence established.
-- Some AI-related records were excluded from the historical count.
-- A precise reference date was missing.
+I contributed additional information about missing historical conversations and separately archived AI coding sessions.
 
-The critical step was not that several AI systems eventually agreed.
+The original statement was corrected accordingly.
 
-**Agreement alone does not establish that a statement is correct.**
+**The important result was not that several AI systems eventually agreed.**
 
-The decisive step was recovering an existing statistical report dated 9 December 2026.
+Agreement between AI systems does not establish factual correctness.
 
-That report provided the historical figures of 39,396 individual messages across 711 conversations.
+The decisive factor was the recovery of an existing document that made the figures verifiable.
 
-The sponsorship text was subsequently corrected to reflect those figures and their limitations.
+This example illustrates the principle behind AXIOM-ZERO:
 
-This example illustrates the difference between mutual confirmation and critical collaboration.
+**Different AI systems can question one another, identify weaknesses, and help improve results, while the human participant retains responsibility and final control.**
 
-**The goal is not agreement. The goal is a better, more verifiable result.**
+It does not prove that multi-AI collaboration always produces better outcomes.
+
+It shows how such collaboration can work in practice.
 
 ### 5. Books Intended to Encourage Independent Thinking
 
