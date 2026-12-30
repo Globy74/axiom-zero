@@ -179,6 +179,8 @@ My financial resources are limited.
 
 **I am not seeking personal financial donations or income.**
 
+Voluntary PayPal contributions through the project website help cover the AI subscriptions used for the project and the upkeep of the website. They are separate from hardware sponsorship.
+
 I am seeking practical technological assistance that would allow this independent initiative to continue.
 
 The purpose of such support would be to improve the tools available for documentation, evaluation, manuscript preparation, and responsible human-AI collaboration.
@@ -204,14 +206,16 @@ My current computer is a GEEKOM A6 with an AMD Ryzen 7 6800H processor and 32 GB
 
 I use it for demanding combinations of software development, AI applications, document processing, and archive management.
 
-As the scale of this work increases, I am interested in a more powerful workstation or desktop computer.
+As the scale of this work increases, I am interested in a more powerful computer suited to running AI models locally.
+
+The planned AXIOM-ZERO Local AI Laboratory, the reasons for this request and the steps towards it are described in [Local AI Laboratory: Vision and Hardware Needs](LOCAL_AI_LABORATORY.md) ([Deutsch](LOCAL_AI_LABORATORY.de.md)). The laboratory does not exist yet.
 
 The desired configuration includes:
 
-- **At least 64 GB RAM**
+- **At least 64 GB of memory, preferably 128 GB**
 - A modern, high-performance processor
-- A dedicated GPU with sufficient VRAM for demanding workloads
-- Fast SSD storage with room for extensive archives
+- A dedicated GPU with sufficient VRAM, or an integrated GPU with fast shared memory
+- Fast SSD storage with room for several large AI models
 - Reliable operation with several demanding applications running simultaneously
 - Suitable connectivity for a multi-monitor working environment
 
@@ -364,6 +368,7 @@ See [LICENSE](LICENSE) for the license notice and full license link. Third-party
 - [INTEGRITY_CHECK.md](INTEGRITY_CHECK.md) — Anti-hallucination and validation principles
 - [PROTOCOL.md](PROTOCOL.md) — Complete protocol containing all 11 Parameters
 - [ARCHIVE_POLICY.md](ARCHIVE_POLICY.md) — Research archive standards
+- [LOCAL_AI_LABORATORY.md](LOCAL_AI_LABORATORY.md) — Planned local AI laboratory and hardware needs ([Deutsch](LOCAL_AI_LABORATORY.de.md))
 - [principles/](principles/) — Supplementary principles, kept separate from the original Parameters
 
 The original 11 Parameters and their priority order remain the foundation. Supporting documentation may be examined, tested and discussed, while the integrity of the original work is preserved.
